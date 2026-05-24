@@ -14,15 +14,21 @@ body {
   color: var(--color-texto);
 }
 .app {
-  max-width: 1200px;
-  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 16px;
+  padding: 20px;
+  background: var(--color-fondo);
+  min-height: 100vh;
 }
 .app-header {
   display: flex;
+  grid-column: 1 / -1;
   justify-content: space-between;
   align-items: center;
   padding: 16px 20px;
-  background: var(--color-fondo);
+  background: var(--color-superficie);
   border-radius: var(--radio-md);
   gap: 12px;
   flex-wrap: wrap;
