@@ -14,7 +14,8 @@
   </head>
 
   <body>
-    <div class="app">
+    <div class="app-layout">
+      <!-- HEADER -->
       <header class="app-header">
         <h1 class="app-titulo">La pecera del Marisco</h1>
         <nav class="navbar">
@@ -22,21 +23,55 @@
             <li><a href="/">Inicio</a></li>
             <li><a href="/perfil.html">Perfil</a></li>
             <li><a href="/">Menu</a></li>
-            <li><a href="/">Acerca de nosotros</a></li>
+            <li><a href="/">Nosotros</a></li>
           </ul>
         </nav>
       </header>
 
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <h2>Categorías</h2>
+        <ul class="sidebar-links">
+          <li><a href="#">Entradas</a></li>
+          <li><a href="#">Platos fuertes</a></li>
+          <li><a href="#">Pastas</a></li>
+          <li><a href="#">Especiales</a></li>
+        </ul>
+      </aside>
+
+      <!-- MAIN -->
       <main class="menu">
         <div class="menu-display">
-          <!-- Plato 1 -->
+          <!-- TARJETA DESTACADA -->
+          <article class="tarjeta-plato tarjeta-destacada">
+            <img
+              class="plato-img"
+              src="/img/menu/cazuelaMariscos.jpg"
+              alt="Cazuela de mariscos"
+            />
+            <div class="plato-header">
+              <span class="plato-nombre"> Cazuela de Mariscos </span>
+              <span class="plato-badge"> Más pedido </span>
+            </div>
+            <p class="plato-desc">
+              Un plato fuerte y reconfortante. Consiste en un estofado espeso de
+              mariscos (camarones, calamares, almejas y trozos de pescado)
+              cocido en un caldo de verduras, leche de coco y especias.
+            </p>
+            <button class="btn-comprar">Realizar pedido</button>
+          </article>
+
+          <!-- TARJETA NORMAL 1 -->
           <article class="tarjeta-plato">
             <img
               class="plato-img"
               src="/img/menu/cevicheMixto.jpg"
               alt="Ceviche Mixto"
             />
-            <span class="plato-nombre">Ceviche Mixto</span>
+            <div class="plato-header">
+              <span class="plato-nombre"> Ceviche Mixto </span>
+              <span class="plato-badge"> Nuevo </span>
+            </div>
             <p class="plato-desc">
               Un clásico fresco y ligero. Preparado con pescado blanco,
               camarones y pulpo, marinado en jugo de limón, cilantro, cebolla
@@ -46,30 +81,19 @@
             <button class="btn-comprar">Realizar pedido</button>
           </article>
 
-          <!-- Plato 2 -->
-          <article class="tarjeta-plato">
-            <img
-              class="plato-img"
-              src="/img/menu/cazuelaMariscos.jpg"
-              alt="Ceviche Mixto"
-            />
-            <span class="plato-nombre">Cazuela de Mariscos</span>
-            <p class="plato-desc">
-              Un plato fuerte y reconfortante. Consiste en un estofado espeso de
-              mariscos (camarones, calamares, almejas y trozos de pescado)
-              cocido en un caldo de verduras, leche de coco y especias.
-            </p>
-            <button class="btn-comprar">Realizar pedido</button>
-          </article>
-
-          <!-- Plato 3 -->
+          <!-- TARJETA NORMAL 2 -->
           <article class="tarjeta-plato">
             <img
               class="plato-img"
               src="/img/menu/pescadoFrito.jpg"
-              alt="Pescado frito con arroz con coco"
+              alt="Ceviche Mixto"
             />
-            <span class="plato-nombre">Pescado frito con Arroz de coco</span>
+            <div class="plato-header">
+              <span class="plato-nombre">
+                Pescado frito con Arroz de coco
+              </span>
+              <span class="plato-badge"> Nuevo </span>
+            </div>
             <p class="plato-desc">
               Pescado del día fresco, frito hasta obtener una piel crujiente y
               dorada. Se acompaña de un esponjoso arroz con coco, ensalada
@@ -78,14 +102,17 @@
             <button class="btn-comprar">Realizar pedido</button>
           </article>
 
-          <!-- Plato 4 -->
+          <!-- TARJETA NORMAL 3 -->
           <article class="tarjeta-plato">
             <img
               class="plato-img"
               src="/img/menu/pulpoParrilla.jpg"
-              alt="Pulpo a la parrilla"
+              alt="Ceviche Mixto"
             />
-            <span class="plato-nombre">Pulpo a la parrilla</span>
+            <div class="plato-header">
+              <span class="plato-nombre"> Pulpo a la parrilla </span>
+              <span class="plato-badge"> Nuevo </span>
+            </div>
             <p class="plato-desc">
               Tentáculos de pulpo marinados al ajo y hierbas, asados a la
               parrilla para un acabado ahumado. Servido sobre un puré de papas
@@ -94,14 +121,17 @@
             <button class="btn-comprar">Realizar pedido</button>
           </article>
 
-          <!-- Plato 5 -->
+          <!-- TARJETA NORMAL 4 -->
           <article class="tarjeta-plato">
             <img
               class="plato-img"
               src="/img/menu/langostinosAjillo.jpg"
-              alt="Langostinos al ajillo"
+              alt="Ceviche Mixto"
             />
-            <span class="plato-nombre">Langostinos al Ajillo</span>
+            <div class="plato-header">
+              <span class="plato-nombre"> Langostinos al Ajillo </span>
+              <span class="plato-badge"> Nuevo </span>
+            </div>
             <p class="plato-desc">
               Langostinos jugosos salteados en una salsa emulsionada de
               mantequilla, vino blanco, ajo confitado y perejil fresco.
@@ -111,14 +141,17 @@
             <button class="btn-comprar">Realizar pedido</button>
           </article>
 
-          <!-- Plato 6 -->
+          <!-- TARJETA NORMAL 5 -->
           <article class="tarjeta-plato">
             <img
               class="plato-img"
-              src="/img/menu/fruttiDiMare.jpg"
-              alt="Frutti di Mare"
+              src="/img/menu/cevicheMixto.jpg"
+              alt="Ceviche Mixto"
             />
-            <span class="plato-nombre">Fettuccine Frutti di Mare</span>
+            <div class="plato-header">
+              <span class="plato-nombre"> Fettuccine Frutti di Mare </span>
+              <span class="plato-badge"> Nuevo </span>
+            </div>
             <p class="plato-desc">
               Pasta fettuccine al dente envuelta en una salsa napolitana
               ligeramente picante (o salsa blanca), generosamente coronada con
@@ -128,6 +161,10 @@
           </article>
         </div>
       </main>
+      <!-- FOOTER -->
+      <footer class="app-footer">
+        <p>© 2026 La Pecera del Marisco</p>
+      </footer>
     </div>
   </body>
 </html>
